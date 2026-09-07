@@ -29,7 +29,7 @@ The application source repository remains private. This repository intentionally
 
 ## Update Workflow
 
-Every private ClawExplorer.ai PR asks whether the change should be added here after merge. Only PRs marked "Yes" by the maintainer should be mirrored into this public changelog.
+Every private ClawExplorer.ai PR asks the maintainer whether the change should be added here after merge. Only PRs explicitly marked "Yes" by the maintainer should be mirrored into this public changelog; do not infer inclusion from the PR being user-facing or publicly deployed.
 
 ## What Does Not Get Published
 
