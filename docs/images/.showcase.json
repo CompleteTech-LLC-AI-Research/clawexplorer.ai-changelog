@@ -1,0 +1,71 @@
+{
+ "outputs": {
+  "README.md": {
+   "bytes": 3486,
+   "fingerprint": "4237b65dda75bd4f8c391c6c816a8621f47aca37c671b36b0cec7abe5b123776",
+   "repository_id": 1228559397,
+   "sha256": "745956eff59771e62f7e8c5dc20bf05fc1f73bb384a5e10cc39aeae613d50c56",
+   "staged_description": {
+    "live_description_sha256": "7b45b63e3f308c2bef28028e954e1f7412b1678cfabd75d9121842bc59715e86",
+    "sha256": "fbb2bea0c0be6373a8b8ed1067c9caf942d8e998c173395c812b49a77abbc1f2",
+    "text": "Public summary-only release notes and feed links for the ClawExplorer.ai events directory."
+   },
+   "tagline_sha256": "656d330ac0cf6f1f8e7cc84c204a22967bc5b50233091102bb6328945cf79c2e"
+  },
+  "banner.png": {
+   "bytes": 59786,
+   "chips": [
+    {
+     "box": [
+      520,
+      238.6,
+      113.7,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "Releases"
+    },
+    {
+     "box": [
+      645.7,
+      238.6,
+      85.8,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Feeds"
+    }
+   ],
+   "fingerprint": "ceb7b819c687d605cc48ee913d57d5ad9d5412f159c149da1bc7dd10bae726bf",
+   "icon_source": "cli",
+   "px": [
+    1280,
+    360
+   ],
+   "repository_id": 1228559397,
+   "scale": 1,
+   "sha256": "543e6ce45c64826e4dae2485ec7458ff99241b72bade58c933b0d8a682455df7",
+   "staged_description": {
+    "live_description_sha256": "7b45b63e3f308c2bef28028e954e1f7412b1678cfabd75d9121842bc59715e86",
+    "sha256": "fbb2bea0c0be6373a8b8ed1067c9caf942d8e998c173395c812b49a77abbc1f2",
+    "text": "Public summary-only release notes and feed links for the ClawExplorer.ai events directory."
+   }
+  },
+  "card.svg": {
+   "bytes": 24731,
+   "fingerprint": "ceb7b819c687d605cc48ee913d57d5ad9d5412f159c149da1bc7dd10bae726bf",
+   "repository_id": 1228559397,
+   "sha256": "bbeba39d94e8675e8c9927318cf5877114e8c2b3af6602d26ea0559a87ef2c85",
+   "staged_description": {
+    "live_description_sha256": "7b45b63e3f308c2bef28028e954e1f7412b1678cfabd75d9121842bc59715e86",
+    "sha256": "fbb2bea0c0be6373a8b8ed1067c9caf942d8e998c173395c812b49a77abbc1f2",
+    "text": "Public summary-only release notes and feed links for the ClawExplorer.ai events directory."
+   }
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
