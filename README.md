@@ -44,7 +44,7 @@ The application source repository remains private. This repository intentionally
 
 | Surface | Screenshot |
 | --- | --- |
-| Homepage events directory | ![ClawExplorer.ai homepage](assets/screenshots/homepage.webp) |
+| Homepage events directory | ![ClawExplorer.ai homepage](assets/screenshots/homepage.png) |
 | RSS feed response in browser | ![ClawExplorer.ai RSS feed](assets/screenshots/rss-feed.png) |
 
 ### What Gets Published Here
